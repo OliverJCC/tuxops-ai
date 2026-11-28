@@ -1,0 +1,75 @@
+# TuxOps AI
+
+An open-source Linux infrastructure monitoring and AI-powered troubleshooting platform.
+
+## Overview
+
+TuxOps AI aims to combine Linux system monitoring, distributed systems, and artificial intelligence to help administrators investigate infrastructure problems using real system data and technical documentation.
+
+The project is currently under active development.
+
+## Current Features
+
+- Linux system information collection.
+- Immutable, typed data models.
+- Unit and integration testing.
+- Reproducible Python dependency management.
+- Static type checking and automated code quality checks.
+
+## Roadmap
+
+- [ ] CPU, memory, disk, network, and process monitoring.
+- [ ] Linux systemd service and Debian packaging.
+- [ ] REST API and persistent storage.
+- [ ] Asynchronous event processing and alerting.
+- [ ] Web-based monitoring dashboard.
+- [ ] LLM integration and retrieval-augmented generation (RAG).
+- [ ] Model Context Protocol (MCP) diagnostic tools.
+- [ ] AI-powered incident investigation agents.
+- [ ] Infrastructure observability and CI/CD.
+
+## Technology Stack
+
+Current: Python 3.12, uv, setuptools, Ruff, mypy, pytest, and Git.
+
+Planned: FastAPI, PostgreSQL, Redis, Docker, React, Qdrant, LangGraph, and MCP.
+
+## Getting Started
+
+### Prerequisites
+
+- Linux or WSL2.
+- Git.
+- uv.
+
+### Installation
+
+```bash
+git clone git@github.com:OliverJCC/tuxops-ai.git
+cd tuxops-ai
+uv sync --locked
+```
+
+### Run the system collector
+
+```bash
+uv run python -c "from tuxops.agent.collectors.system import collect_system_info; print(collect_system_info())"
+```
+
+### Run quality checks
+
+```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy src
+uv run pytest -v
+```
+
+## Architecture Decisions
+
+Architecture Decision Records (ADRs) are available in [docs/decisions](docs/decisions/).
+
+## License
+
+MIT License.
+
