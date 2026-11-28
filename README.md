@@ -15,6 +15,10 @@ The project is currently under active development.
 - Unit and integration testing.
 - Reproducible Python dependency management.
 - Static type checking and automated code quality checks.
+- Aggregate CPU utilization monitoring using `/proc/stat`.
+- Configurable CPU sampling intervals.
+- CPU counter validation and error handling.
+
 
 ## Roadmap
 
