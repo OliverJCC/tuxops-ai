@@ -1,4 +1,5 @@
 # TuxOps AI
+[![CI](https://github.com/OliverJCC/tuxops-ai/actions/workflows/ci.yaml/badge.svg)](https://github.com/OliverJCC/tuxops-ai/actions/workflows/ci.yaml)
 
 An open-source Linux infrastructure monitoring and AI-powered troubleshooting platform.
 
@@ -22,6 +23,12 @@ The project is currently under active development.
 - Available-memory-based utilization calculations.
 - Memory metric normalization to bytes.
 - Validation of memory statistics and required kernel fields.
+- Virtual memory activity monitoring using `/proc/vmstat`.
+- Minor and major page fault rate calculations.
+- Swap activity and OOM kill event monitoring.
+- Memory Pressure Stall Information (PSI).
+- Monotonic-clock-based metric sampling.
+
 
 ## Roadmap
 
