@@ -18,7 +18,10 @@ The project is currently under active development.
 - Aggregate CPU utilization monitoring using `/proc/stat`.
 - Configurable CPU sampling intervals.
 - CPU counter validation and error handling.
-
+- Linux RAM and swap monitoring using `/proc/meminfo`.
+- Available-memory-based utilization calculations.
+- Memory metric normalization to bytes.
+- Validation of memory statistics and required kernel fields.
 
 ## Roadmap
 
