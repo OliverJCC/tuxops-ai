@@ -43,6 +43,14 @@ The project is currently under active development.
 - Average read and write latency measurements.
 - Device busy time and I/O queue depth monitoring.
 - Block device identity and counter validation.
+- Linux network interface monitoring using `/proc/net/dev`.
+- Receive and transmit throughput calculations.
+- Packet, error, and dropped packet rate monitoring.
+- Interface metadata collection using sysfs.
+- MTU, MAC address, and reported link speed detection.
+- Loopback interface identification.
+- Network counter validation and disappearance detection.
+
 
 ## Roadmap
 
