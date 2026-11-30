@@ -62,6 +62,13 @@ The project is currently under active development.
 - Timezone-aware UTC collection timestamps.
 - Boot ID validation and normalization.
 - Boot session comparison for counter continuity checks.
+- Linux cgroups v2 resource monitoring.
+- Cgroup CPU quotas, utilization, and throttling.
+- Cgroup memory usage, local limits, and OOM events.
+- Cgroup task counts and local PID limits.
+- Automatic current cgroup discovery.
+- Explicit cgroup selection and path validation.
+- Handling of unavailable controllers and unlimited limits.
 
 
 
