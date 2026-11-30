@@ -57,6 +57,12 @@ The project is currently under active development.
 - PID reuse detection using process start time.
 - Process-level I/O and file descriptor monitoring.
 - Handling of disappearing and inaccessible processes.
+- Linux system uptime and accumulated CPU idle monitoring.
+- Kernel boot timestamp and boot session identification.
+- Timezone-aware UTC collection timestamps.
+- Boot ID validation and normalization.
+- Boot session comparison for counter continuity checks.
+
 
 
 ## Roadmap
