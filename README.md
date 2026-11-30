@@ -38,7 +38,11 @@ The project is currently under active development.
 - Read-only filesystem detection.
 - Mount discovery using `/proc/self/mountinfo`.
 - Mount namespace-aware filesystem discovery.
-
+- Block device performance monitoring using `/proc/diskstats`.
+- Read and write throughput and IOPS calculations.
+- Average read and write latency measurements.
+- Device busy time and I/O queue depth monitoring.
+- Block device identity and counter validation.
 
 ## Roadmap
 
