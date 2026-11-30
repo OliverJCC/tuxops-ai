@@ -32,6 +32,12 @@ The project is currently under active development.
 - 1, 5, and 15-minute load averages.
 - Scheduler task statistics and logical CPU detection.
 - CPU-normalized load calculations.
+- Linux filesystem capacity monitoring using `os.statvfs()`.
+- Free, available, and reserved storage calculations.
+- Inode utilization monitoring.
+- Read-only filesystem detection.
+- Mount discovery using `/proc/self/mountinfo`.
+- Mount namespace-aware filesystem discovery.
 
 
 ## Roadmap
