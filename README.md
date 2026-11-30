@@ -28,6 +28,10 @@ The project is currently under active development.
 - Swap activity and OOM kill event monitoring.
 - Memory Pressure Stall Information (PSI).
 - Monotonic-clock-based metric sampling.
+- Linux system load monitoring using `/proc/loadavg`.
+- 1, 5, and 15-minute load averages.
+- Scheduler task statistics and logical CPU detection.
+- CPU-normalized load calculations.
 
 
 ## Roadmap
