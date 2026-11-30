@@ -50,6 +50,13 @@ The project is currently under active development.
 - MTU, MAC address, and reported link speed detection.
 - Loopback interface identification.
 - Network counter validation and disappearance detection.
+- Linux process monitoring using native procfs interfaces.
+- Per-process CPU utilization and page fault rates.
+- Resident and virtual memory statistics.
+- Process discovery and configurable resource rankings.
+- PID reuse detection using process start time.
+- Process-level I/O and file descriptor monitoring.
+- Handling of disappearing and inaccessible processes.
 
 
 ## Roadmap
