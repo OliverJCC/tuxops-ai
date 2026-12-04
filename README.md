@@ -77,6 +77,14 @@ The project is currently under active development.
 - Collector-level execution duration and logging.
 - Versioned JSON serialization.
 - Configurable process resource rankings.
+- Linux monitoring command-line interface.
+- Single and periodic metrics collection.
+- Configurable sampling intervals and worker counts.
+- JSON and NDJSON output.
+- Separate metrics and operational logging streams.
+- Explicit process exit codes.
+- Graceful shutdown support for SIGINT and SIGTERM.
+- Python console script entry point.
 
 
 
@@ -128,6 +136,81 @@ uv run ruff format --check .
 uv run mypy src
 uv run pytest -v
 ```
+
+## Agent CLI
+
+Install the development environment:
+
+```bash
+uv sync --dev
+```
+
+Display available commands:
+
+```bash
+uv run tuxops-agent --help
+```
+
+Collect a single snapshot:
+
+```bash
+uv run tuxops-agent collect --pretty
+```
+
+Collect metrics periodically:
+
+```bash
+uv run tuxops-agent monitor --interval 1 --period 5
+```
+
+Collect network and block device metrics:
+
+```bash
+uv run tuxops-agent collect \
+    --interface eth0 \
+    --disk-device sdd \
+    --workers 8
+```
+
+Network interface and block device names must match
+the target Linux system.
+
+## Performance
+
+A local benchmark on Ubuntu WSL2 measured the median
+collection duration across three runs per worker
+configuration using 13 registered collectors and
+a one-second sampling interval.
+
+| Workers | Median duration | Speedup |
+|---------|-----------------|---------|
+| 1       | 6.0125 s        | 1.00x   |
+| 2       | 3.0086 s        | 2.00x   |
+| 4       | 2.0087 s        | 2.99x   |
+| 8       | 1.0193 s        | 5.90x   |
+| 16      | 1.0196 s        | 5.90x   |
+
+Concurrent collection with eight workers reduced
+collection latency by approximately 83%.
+
+Results are environment- and workload-dependent.
+
+## Quality Assurance
+
+The Linux monitoring agent currently includes
+449 passing automated tests.
+
+Development quality checks:
+
+```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy src
+uv run pytest -q
+```
+
+Continuous integration is configured using GitHub Actions.
+
 
 ## Architecture Decisions
 
