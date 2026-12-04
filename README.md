@@ -69,6 +69,14 @@ The project is currently under active development.
 - Automatic current cgroup discovery.
 - Explicit cgroup selection and path validation.
 - Handling of unavailable controllers and unlimited limits.
+- Concurrent Linux metrics collection using ThreadPoolExecutor.
+- Configurable collector registry and dependency injection.
+- Structural collector contracts using Python Protocol.
+- Unified metrics snapshots with partial failure isolation.
+- Configurable worker counts and soft collection timeouts.
+- Collector-level execution duration and logging.
+- Versioned JSON serialization.
+- Configurable process resource rankings.
 
 
 
